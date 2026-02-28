@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Mes de Amor ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <audio id="bgMusic" src="assets/audio/love-music.mp3" loop></audio>
+    
+    <div class="background">
+        <div class="stars"></div>
+        <div class="particles"></div>
+    </div>
+
+    <div class="container">
+        <!-- Corazones cayendo -->
+        <div class="hearts-container" id="heartsContainer"></div>
+
+        <!-- Contenido inicial - Botón Me Amas -->
+        <div class="initial-content" id="initialContent">
+            <h1 class="title-initial">¡UN MES JUNTOS! 💕</h1>
+            <button id="loveBtn" class="btn btn-love-big">¿Me amas?</button>
+        </div>
+
+        <!-- Contenido principal - Galería -->
+        <div class="main-content" id="mainContent" style="display: none;">
+            <h2 class="gallery-title">Elige la foto que te guste ✨</h2>
+            <div class="photos-scroll" id="photosScroll">
+                <div class="photos-track" id="photosTrack"></div>
+            </div>
+        </div>
+
+        <!-- Contenedor Final - Corazón con Carta -->
+        <div class="heart-final-container" id="heartFinalContainer" style="display: none;">
+            <div class="heart-shape" id="heartShape"></div>
+            <div class="love-letter-final" id="loveLetterFinal">
+                <div class="letter-front">
+                    <p>💌 Haz clic aquí 💌</p>
+                </div>
+                <div class="letter-back">
+                    <div class="letter-content">
+                        <div class="selected-photos" id="selectedPhotos"></div>
+                        <h3>Mi amor</h3>
+                        <p>ya cumplimos un mes de estar de novios y mas de 8 años de conocernos y vernos tambien como algo mas que solo amigos y la verdad es que te amo demaciado</p>
+                        <p>te amo cada dia y cada noche y ojala nunca te vallas de mi vida y que los dos superemos nuestros prblemas y seguir adelante.</p>
+                        <p>Gracias por ser tú, por amarme así, por hacer mis días mágicos.</p>
+                        <p>Te amo infinito mi niña hermosa 💕</p>
+                        <p class="signature">Con todo mi amor,<br>Diego</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lluvia de elementos -->
+        <div id="rainContainer"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
